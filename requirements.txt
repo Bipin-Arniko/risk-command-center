@@ -1,0 +1,14 @@
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.15.0
+scipy>=1.10.0
+statsmodels>=0.14.0
+yfinance>=0.2.18
+duckdb>=0.9.0
+reportlab>=4.0.0
+pytest>=7.4.0
+pre-commit>=3.3.0
+ruff>=0.0.280
+mypy>=1.5.0
+black>=23.7.0
